@@ -11,11 +11,28 @@ usefull in livecode performances. So with this package we are trying to make
 creation process simple and transparent.
 
 Instead of trying to map full genomes or single genes to musical data we take a
-[[https://www.merriam-webster.com/dictionary/codon][codon]] as our main construction material for composition also we are using only
+[[https://www.merriam-webster.com/dictionary/codon][codon]] as our main construction material for composition also we using only
 scale degrees for creating musical sequences.
+
+* Data mapping
+We use codons (or triplets) to display genetic data in degrees of the musical
+scale. The codon consists of three amino acids, each of which can be Adenine,
+Guanine, Cytosine or Thymine.
+
+We mapping each amino acid to an integer from 0 to 3, so codon will be
+presented as a list of three numbers (ex. codon GGC which encode glycine
+will be 113).
+
+Then we take sum of first and second numbers as scale degree where 0 is tonic,
+1 supertonic, 2 mediant e.t.c. Our GGC codon will be a mediant (1 + 1 = 2).
+Further we use sum of second and third numbers to get length of note by mapping
+this number on list (1 1/2 1/4 1/8 1/16 1/32 1/64 1/128). I our example we got
+4 as note value's index so 1/16 will be generated.
+
+After that we decide is it pause or not by matching with list of stop-codons
+(TGA, TAG, TAA). For pauses we generate 0 as amplitude and 1 otherwise. 
+
 
 * Footnotes
 
 [[https://user.eng.umd.edu/~blj/algorithmic_composition/icmc.95.html][Bruce L Jacob COMPOSING WITH GENETIC ALGORITHMS]]
-
-
