@@ -1,0 +1,21 @@
+* Introduction
+Using genetic data in music composing is a not innovation for now.
+The technique has been used in music before: (Horner, A. 1991) describes
+the application of genetic algorithms to thematic transformation, (Biles, J.)
+describes a genetic-based jazz soloist, and (Horowitz, D.) describes
+a genetic algorithm for creating interesting rhythms.
+
+Most of this applications produce complex scores or rendered music pieces
+thats minimizes the composer's involvement to creative process and not
+usefull in livecode performances. So with this package we are trying to make
+creation process simple and transparent.
+
+Instead of trying to map full genomes or single genes to musical data we take a
+[[https://www.merriam-webster.com/dictionary/codon][codon]] as our main construction material for composition also we are using only
+scale degrees for creating musical sequences.
+
+* Footnotes
+
+[[https://user.eng.umd.edu/~blj/algorithmic_composition/icmc.95.html][Bruce L Jacob COMPOSING WITH GENETIC ALGORITHMS]]
+
+
