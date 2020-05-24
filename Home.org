@@ -1,9 +1,9 @@
 * Introduction
 Using genetic data in music composing is a not innovation for now.
-The technique has been used in music before: (Horner, A. 1991) describes
-the application of genetic algorithms to thematic transformation, (Biles, J.)
-describes a genetic-based jazz soloist, and (Horowitz, D.) describes
-a genetic algorithm for creating interesting rhythms.
+The technique has been used in music before: A.Horner in 1991 describes
+the application of genetic algorithms to thematic transformation, J.Biles
+describes a genetic-based jazz soloist, and D.Horowitz describes a genetic
+algorithm for creating interesting rhythms.
 
 Most of this applications produce complex scores or rendered music pieces
 thats minimizes the composer's involvement to creative process and not
